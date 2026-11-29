@@ -1,9 +1,88 @@
 {
- "updatedAt": "2026-11-29T00:10:19.032Z",
+ "updatedAt": "2026-11-29T05:20:16.998Z",
  "days": {
   "2026-11-29": {
    "token": "C3Cv3iaeX4gxRKXF",
-   "players": {}
+   "players": {
+    "6af8b31f19669ae9513c6e56": {
+     "nick": "KayakHome67",
+     "country": "us",
+     "total": 5812,
+     "time": 871,
+     "km": 19011,
+     "rounds": [
+      {
+       "points": 316,
+       "lat": 12.6502,
+       "lng": 12.5169,
+       "km": 4120.6,
+       "time": 152,
+       "timedOut": false
+      },
+      {
+       "points": 3449,
+       "lat": 50.4158,
+       "lng": 14.2598,
+       "km": 554,
+       "time": 180,
+       "timedOut": false
+      },
+      {
+       "points": 1718,
+       "lat": 23.7411,
+       "lng": 90.4304,
+       "km": 1593.5,
+       "time": 179,
+       "timedOut": false
+      },
+      {
+       "points": 0,
+       "lat": 0,
+       "lng": 0,
+       "km": 8684,
+       "time": 180,
+       "timedOut": true
+      },
+      {
+       "points": 329,
+       "lat": 45.2707,
+       "lng": 25.0238,
+       "km": 4059,
+       "time": 180,
+       "timedOut": false
+      }
+     ]
+    }
+   },
+   "map": "World",
+   "timeLimit": 180,
+   "rounds": [
+    {
+     "country": "bw",
+     "lat": -21.3869,
+     "lng": 27.4396
+    },
+    {
+     "country": "hu",
+     "lat": 46.5252,
+     "lng": 18.9589
+    },
+    {
+     "country": "th",
+     "lat": 12.6053,
+     "lng": 99.9443
+    },
+    {
+     "country": "cl",
+     "lat": -42.4679,
+     "lng": -73.7627
+    },
+    {
+     "country": "kg",
+     "lat": 42.3112,
+     "lng": 76.2975
+    }
+   ]
   },
   "2026-11-28": {
    "token": "YVecw02CgTWP1PaJ",

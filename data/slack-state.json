@@ -1,10 +1,5 @@
 {
  "pinged": {
-  "2026-11-20": [
-   "6af8b31f19669ae9513c6e56",
-   "69acf4f717013e56098412b8",
-   "6adb74735935729b69a67074"
-  ],
   "2026-11-23": [
    "6aea3baaa471052e7d2233e1"
   ],
@@ -26,6 +21,9 @@
   ],
   "2026-11-28": [
    "60510ee60c30bf0001659a65"
+  ],
+  "2026-11-29": [
+   "6af8b31f19669ae9513c6e56"
   ]
  },
  "recapped": [
@@ -63,6 +61,7 @@
   "Steady hands, questionable round three.",
   "The map was confusing today. We believe you.",
   "Solid. Respectable. Mildly boring.",
-  "Not bad, the bollards are proud of you."
+  "Not bad, the bollards are proud of you.",
+  "Interesting interpretation of the map."
  ]
 }
