@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T05:20:16.998Z",
+ "updatedAt": "2026-11-29T21:45:14.075Z",
  "days": {
   "2026-11-29": {
    "token": "C3Cv3iaeX4gxRKXF",
@@ -48,6 +48,55 @@
        "lat": 45.2707,
        "lng": 25.0238,
        "km": 4059,
+       "time": 180,
+       "timedOut": false
+      }
+     ]
+    },
+    "6ae4bddbc37fc57199714d4e": {
+     "nick": "SeaShorey77",
+     "country": "us",
+     "total": 13063,
+     "time": 892,
+     "km": 7393.3,
+     "rounds": [
+      {
+       "points": 997,
+       "lat": -1.798,
+       "lng": 36.8646,
+       "km": 2405.6,
+       "time": 180,
+       "timedOut": false
+      },
+      {
+       "points": 4698,
+       "lat": 47.3188,
+       "lng": 18.5706,
+       "km": 93,
+       "time": 180,
+       "timedOut": false
+      },
+      {
+       "points": 4548,
+       "lat": 13.2273,
+       "lng": 101.0803,
+       "km": 141.2,
+       "time": 172,
+       "timedOut": false
+      },
+      {
+       "points": 2387,
+       "lat": -37.5297,
+       "lng": -62.5176,
+       "km": 1102.8,
+       "time": 180,
+       "timedOut": false
+      },
+      {
+       "points": 433,
+       "lat": 55.0275,
+       "lng": 29.2204,
+       "km": 3650.8,
        "time": 180,
        "timedOut": false
       }
