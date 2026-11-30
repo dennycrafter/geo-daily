@@ -1,8 +1,5 @@
 {
  "pinged": {
-  "2026-11-23": [
-   "6aea3baaa471052e7d2233e1"
-  ],
   "2026-11-24": [
    "69acf4f717013e56098412b8",
    "60510ee60c30bf0001659a65",
@@ -25,6 +22,9 @@
   "2026-11-29": [
    "6af8b31f19669ae9513c6e56",
    "6ae4bddbc37fc57199714d4e"
+  ],
+  "2026-11-30": [
+   "60510ee60c30bf0001659a65"
   ]
  },
  "recapped": [
@@ -64,6 +64,7 @@
   "Solid. Respectable. Mildly boring.",
   "Not bad, the bollards are proud of you.",
   "Interesting interpretation of the map.",
-  "Bold choices were made."
+  "Bold choices were made.",
+  "Was that a guess or a sneeze?"
  ]
 }
